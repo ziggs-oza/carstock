@@ -6,11 +6,8 @@ A full-stack MERN application for automotive services, car buying/selling, and v
 
 CarStock is a comprehensive automotive platform that connects vehicle owners with certified mechanics, enables buying and selling of used cars, and provides access to premium car modifications and accessories.
 
-## 👥 Team
-
-- **Pratik Vala** - Founder & CEO (Owner)
-- **Abhinav Singh** - Co-Founder & CTO
-- **Dhruv Patel** - Co-Founder & COO
+project done by : 
+jignesh kumar 
 
 ## ✨ Features
 
@@ -242,8 +239,8 @@ This project was created as a comprehensive automotive platform. Contributions, 
 ## 📧 Contact
 
 For any queries or support:
-- **Owner**: Pratik Vala
-- **Team**: Abinav Singh, Dhruv Patel
+- **Owner**: jignesh
+
 
 ---
 
